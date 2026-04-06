@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.local
+__pycache__/
+*.pyc
+.DS_Store
+dist/
+build/
+.idea/
+.vscode/
+shared_volume/*
+!shared_volume/.gitkeep
